@@ -29,3 +29,17 @@ The server creates a separate thread for each connected client. This allows mult
 - Variables
 - User input
 - Conditional statements
+
+- Loops
+- Functions
+- Exception handling
+- Socket programming
+- Encoding and decoding
+- Multithreading
+
+## Testing
+- Successful connections: Connected a client to the server.
+- Multiple messages: Sent several messages and verified that the server received them.
+- Disconnection: Disconnected both clients without stopping the server.
+- Connection errors: Stopped the server and attempted to connect. The client displayed an error message.
+- Multiple clients: Connected two clients at the same time and sent messages from both clients.
