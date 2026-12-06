@@ -1,0 +1,16 @@
+Searching and Sorting Performance Results
+
+Dataset Size: 100
+Bubble Sort: 0.00035270 seconds
+Built-In Sort: 0.00001100 seconds
+Built-In Sort was faster.
+
+Dataset Size: 500
+Bubble Sort: 0.00917850 seconds
+Built-In Sort: 0.00004460 seconds
+Built-In Sort was faster.
+
+Dataset Size: 1000
+Bubble Sort: 0.03837280 seconds
+Built-In Sort: 0.00008080 seconds
+Built-In Sort was faster.
